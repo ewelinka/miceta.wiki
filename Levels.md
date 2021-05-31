@@ -1,6 +1,6 @@
 | Tables        | Numbers to build           | Arithmetic operations  | Number of arithmetic operations |
 | ------------- |:-------------:| -----:|:-------------:|
-| TUTORIAL  | Random number between 1 and 10 | - | 1 |
+| Tutorial  | Random number between 1 and 10 | - | 1 |
 | Steps   | 2, 3, 5, 7, 9, 10, 9, 8, 7 | 2+1; 3+2; 5+2, 7+2, 9+1, 10-1, 9-1, 8-1 | 9 |
 | Knock knock  | 1, 3, 5, 7, 9, 2, 4, 6, 8, 10| 1+2, 3+2, 5+2, 7+2, 9-7, 2+2, 4+2, 6+2, 8+2 | 9 |
 | Magic potion ingredients  | 9, 7, 5, 3, 1, 2, 4, 2, 7, 2, 10, 2, 5, 2, 8 | 9-2, 7-2, 5-2, 3-2, 1+1, 2+2, 4-2, 2+5, 7-5, 2+8, 10-8, 2+3, 5-3, 2+6 | 14 |
